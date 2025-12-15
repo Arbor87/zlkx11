@@ -6,12 +6,16 @@
     <div class="count-area self-center">
       <count-area></count-area>
     </div>
+    <div class="timer-area self-center mt-10">
+      <timer></timer>
+    </div>
   </div>
 </template>
 
 <script setup lang="ts">
 import SloganArea from "@/components/SloganArea.vue";
 import CountArea from "@/components/CountArea.vue";
+import Timer from "@/components/Timer.vue";
 </script>
 
 <style scoped></style>
